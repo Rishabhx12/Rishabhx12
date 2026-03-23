@@ -18,7 +18,7 @@
 
 I'm a B.Tech graduate in Information Technology from AKTU University with hands-on experience in full-stack development, data analysis, and business analytics. I love building things that are actually useful — from Django REST APIs to AI-powered virtual assistants with emotion recognition.
 
-- 🔭 Currently working on: **Full-stack Django web apps & REST APIs**
+- 🔭 Currently working on: **Data & Business Analysis**
 - 🌱 Exploring: **Machine Learning, Power BI dashboards, cloud deployment**
 - 💼 Previously: **Business Analyst @ Meditech Global Healthcare | Co-Lead Intern @ BlueStocks.in**
 - 🗣️ Languages: **English, Hindi, French**
